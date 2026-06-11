@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>聯詠科技 Domain Brief - Hsien Ching Liao</title>
+  <style>
+    :root {
+      --ink: #18202b;
+      --muted: #5c6878;
+      --line: #d8dee8;
+      --soft: #f5f7fa;
+      --accent: #0f6b72;
+      --accent-2: #9b4d2b;
+      --paper: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Microsoft JhengHei", "Noto Sans TC", Arial, sans-serif;
+      color: var(--ink);
+      background: #eef1f5;
+      line-height: 1.72;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .page {
+      max-width: 1060px;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 16px 45px rgba(27, 39, 56, .12);
+    }
+
+    header {
+      padding: 54px 56px 42px;
+      background:
+        linear-gradient(135deg, rgba(15, 107, 114, .96), rgba(29, 48, 67, .96)),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,.22), transparent 32%);
+      color: #fff;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: 13px;
+      opacity: .86;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 36px;
+      line-height: 1.22;
+      letter-spacing: 0;
+      max-width: 920px;
+      text-wrap: balance;
+    }
+
+    .subtitle {
+      max-width: 780px;
+      font-size: 18px;
+      color: rgba(255, 255, 255, .9);
+      margin: 0;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .pill {
+      border: 1px solid rgba(255,255,255,.32);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      color: rgba(255,255,255,.92);
+    }
+
+    main { padding: 34px 56px 58px; }
+
+    section {
+      border-top: 1px solid var(--line);
+      padding: 30px 0;
+    }
+
+    section:first-child { border-top: 0; padding-top: 0; }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 23px;
+      line-height: 1.28;
+      letter-spacing: 0;
+      color: #142838;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 17px;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    p { margin: 8px 0 12px; }
+
+    .lead {
+      font-size: 17px;
+      color: #273447;
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px 18px;
+      background: #fff;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: #172536;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 11px 12px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: var(--soft);
+      color: #243145;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 22px;
+    }
+
+    li { margin: 5px 0; }
+
+    .callout {
+      margin: 18px 0 4px;
+      padding: 16px 18px;
+      background: #f7f3ef;
+      border: 1px solid #ead7c9;
+      border-left: 4px solid var(--accent-2);
+      border-radius: 8px;
+    }
+
+    .quote {
+      font-weight: 700;
+      color: #172536;
+    }
+
+    .source-list li {
+      margin-bottom: 8px;
+    }
+
+    .tech-diagram {
+      margin: 18px 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfe;
+      overflow: hidden;
+    }
+
+    .tech-diagram svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .tech-note {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    .process-map {
+      margin: 18px 0 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: linear-gradient(180deg, #fbfcfe, #f6f9fb);
+      padding: 18px;
+    }
+
+    .process-map svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .process-item {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fff;
+      min-height: 148px;
+    }
+
+    .process-item b {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--accent);
+      font-size: 15px;
+    }
+
+    .process-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.62;
+    }
+
+    @media (max-width: 720px) {
+      header { padding: 38px 24px 32px; }
+      main { padding: 26px 24px 42px; }
+      h1 { font-size: 29px; text-wrap: balance; }
+      .subtitle { font-size: 16px; }
+      .grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; }
+      table { font-size: 14px; }
+      th, td { padding: 9px; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { box-shadow: none; max-width: none; }
+      a { color: var(--ink); }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="eyebrow">Company Domain Brief</div>
+      <h1>聯詠科技 Novatek：製程 / 元件 / 產品工程應徵職務對齊</h1>
+      <p class="subtitle">以聯詠的顯示 IC、SoC 與車用顯示 solution 為背景，對齊「新製程新元件開發、NPI、量產良率與品質提升」職缺需求。</p>
+      <div class="meta">
+        <span class="pill">Prepared by Hsien Ching Liao</span>
+        <span class="pill">Target: Semiconductor Process / Product Engineering</span>
+        <span class="pill">Use: HR / Hiring Manager Review</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>閱讀重點</h2>
+        <p class="lead">這份 brief 先建立聯詠的公司與產品 domain context，再對齊此職缺在新製程 / 新元件、NPI、量產良率與品質管理上的核心挑戰，最後說明 Hsien Ching Liao 的 KLA 製程工程與 NPI 背景如何支援此角色。</p>
+      </section>
+
+      <section>
+        <h2>聯詠的核心定位：Display IC + SoC solution design house</h2>
+        <p>我對聯詠的理解是：它不是單純設計單一顯示驅動晶片，而是以 Display Driver IC、TCON / Bridge、SoC、Power Management Controller 與影像 / 顯示相關 solution 為核心，協助面板、系統與品牌客戶把顯示規格、訊號處理、功耗、觸控整合、品質與量產時程整合成可出貨產品。</p>
+        <p>對此職缺而言，關鍵不在公司基本資料，而在聯詠作為 design house 如何把設計端需求轉換成可被 foundry 製程、device characteristic、product validation、yield learning 與 quality system 支撐的量產條件。也因此，熟悉晶圓製程、製程變異、元件驗證、新產品導入與良率改善的人，能在 design、foundry、test、quality 與 production readiness 之間創造實際價值。</p>
+        <div class="grid">
+          <div class="card">
+            <strong>Display IC 是核心</strong>
+            聯詠的核心價值來自顯示驅動與顯示系統整合能力；我會關注這些 IC 如何影響畫質、功耗、EMI、可靠度、成本與客戶導入速度。
+          </div>
+          <div class="card">
+            <strong>從 IC 到 total solution</strong>
+            聯詠的產品不只是一顆晶片，而是連結 driver、TCON、SoC、power management、touch integration、test、quality 與量產供應鏈的 solution。
+          </div>
+          <div class="card">
+            <strong>製程與元件驗證是量產基礎</strong>
+            新製程與新元件要支撐產品規格，必須同時考慮 device performance、process window、reliability、yield monitor 與 foundry readiness。
+          </div>
+          <div class="card">
+            <strong>角色價值在跨界整合</strong>
+            此職缺需要把 design intent、wafer fab capability、product engineering data、quality requirement 與客戶時程整合成可執行的導入計畫。
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>產品與市場地圖</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>產品線</th>
+              <th>主要應用</th>
+              <th>對這個職缺的意義</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Display Driver IC</td>
+              <td>TV、Notebook、Monitor、Tablet、Camera、Automotive Display、Smartphone、Wearable</td>
+              <td>DDI 牽涉高壓 / 類比 / 混合訊號特性，製程穩定性、device matching、leakage、ESD、可靠度與良率會直接影響顯示品質與量產成本。</td>
+            </tr>
+            <tr>
+              <td>SoC / Timing Controller / Monitor & TV Controller</td>
+              <td>TV、Notebook、Desktop Monitor、Smart TV、影像與訊號處理</td>
+              <td>SoC 產品需要跨設計、測試、製程與封測的整合能力；量產問題常不只是單一製程，而是規格、測試條件、製程角落與客戶應用條件共同作用。</td>
+            </tr>
+            <tr>
+              <td>Power Management Controller</td>
+              <td>TV、Notebook、Monitor、Smartphone、Wearable</td>
+              <td>JD 特別提到「電源管理元件與製程開發」，代表角色需要理解 power device / mixed-signal 元件與製程選擇如何影響耐壓、導通阻抗、漏電、可靠度與熱/功耗表現；BCD / HV 相關概念可作為面對此類元件時的技術準備方向。</td>
+            </tr>
+            <tr>
+              <td>Automotive TCON / Bridge / TDDI</td>
+              <td>車載顯示、觸控與智慧座艙相關應用</td>
+              <td>車用產品更重視 functional safety、quality system、traceability、validation evidence 與長期供應穩定性，與 JD 的品質提升、產品工程管理高度相關。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>技術理解：Display IC 從規格到量產的關鍵鏈條</h2>
+        <p class="lead">聯詠的產品 domain 可以用「顯示需求如何被轉成可量產 IC」來理解。Display Driver IC、TCON / Bridge、TDDI、SoC 與 Power Management Controller 不只是不同晶片分類，而是共同支撐畫質、觸控、訊號處理、功耗、可靠度與客戶平台導入的系統鏈條。</p>
+
+        <div class="tech-diagram" aria-label="Novatek display IC technical flow diagram">
+          <svg viewBox="0 0 980 520" role="img" aria-labelledby="tech-title tech-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="tech-title">Display IC technical flow</title>
+            <desc id="tech-desc">Diagram showing customer display requirements flowing into system architecture, IC building blocks, foundry process and validation, then mass production readiness.</desc>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path d="M0,0 L0,6 L9,3 z" fill="#55707c" />
+              </marker>
+              <style>
+                .box{fill:#fff;stroke:#cfd7e3;stroke-width:2}
+                .boxA{fill:#eef7f7;stroke:#0f6b72;stroke-width:2}
+                .boxB{fill:#fff6f0;stroke:#9b4d2b;stroke-width:2}
+                .label{font:600 18px 'Microsoft JhengHei', Arial, sans-serif;fill:#18202b}
+                .small{font:14px 'Microsoft JhengHei', Arial, sans-serif;fill:#4e5c6b}
+                .tiny{font:12px 'Microsoft JhengHei', Arial, sans-serif;fill:#5c6878}
+                .arrow{stroke:#55707c;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+              </style>
+            </defs>
+
+            <rect x="30" y="42" width="170" height="105" rx="8" class="boxA"/>
+            <text x="115" y="74" text-anchor="middle" class="label">客戶顯示需求</text>
+            <text x="115" y="101" text-anchor="middle" class="small">解析度 / 更新率</text>
+            <text x="115" y="122" text-anchor="middle" class="small">功耗 / EMI / 成本</text>
+
+            <rect x="260" y="42" width="190" height="105" rx="8" class="box"/>
+            <text x="355" y="74" text-anchor="middle" class="label">系統架構拆解</text>
+            <text x="355" y="101" text-anchor="middle" class="small">Panel interface</text>
+            <text x="355" y="122" text-anchor="middle" class="small">Touch / image / power</text>
+
+            <rect x="520" y="22" width="190" height="145" rx="8" class="boxA"/>
+            <text x="615" y="55" text-anchor="middle" class="label">IC 功能模組</text>
+            <text x="615" y="84" text-anchor="middle" class="small">DDI / TCON / Bridge</text>
+            <text x="615" y="106" text-anchor="middle" class="small">TDDI / SoC / PMIC</text>
+            <text x="615" y="130" text-anchor="middle" class="tiny">高整合度、低功耗、穩定顯示</text>
+
+            <rect x="780" y="42" width="170" height="105" rx="8" class="boxB"/>
+            <text x="865" y="74" text-anchor="middle" class="label">客戶導入</text>
+            <text x="865" y="101" text-anchor="middle" class="small">Panel / TV / NB</text>
+            <text x="865" y="122" text-anchor="middle" class="small">車用顯示平台</text>
+
+            <rect x="80" y="280" width="250" height="132" rx="8" class="box"/>
+            <text x="205" y="315" text-anchor="middle" class="label">Foundry 製程 / 元件</text>
+            <text x="205" y="347" text-anchor="middle" class="small">HV / Power / Mixed-signal</text>
+            <text x="205" y="372" text-anchor="middle" class="small">Device split / corner</text>
+            <text x="205" y="398" text-anchor="middle" class="tiny">process window、reliability、yield monitor</text>
+
+            <rect x="365" y="280" width="250" height="132" rx="8" class="box"/>
+            <text x="490" y="315" text-anchor="middle" class="label">產品驗證 / 測試</text>
+            <text x="490" y="347" text-anchor="middle" class="small">CP / FT / FA / DOE</text>
+            <text x="490" y="372" text-anchor="middle" class="small">Qualification readiness</text>
+            <text x="490" y="398" text-anchor="middle" class="tiny">從異常現象收斂到工程判斷</text>
+
+            <rect x="650" y="280" width="250" height="132" rx="8" class="boxB"/>
+            <text x="775" y="315" text-anchor="middle" class="label">量產與品質閉環</text>
+            <text x="775" y="347" text-anchor="middle" class="small">Yield learning</text>
+            <text x="775" y="372" text-anchor="middle" class="small">Change control / traceability</text>
+            <text x="775" y="398" text-anchor="middle" class="tiny">特別對應車用與高可靠度產品</text>
+
+            <path d="M200 94 H252" class="arrow"/>
+            <path d="M450 94 H512" class="arrow"/>
+            <path d="M710 94 H772" class="arrow"/>
+            <path d="M615 168 V220 H205 V272" class="arrow"/>
+            <path d="M330 346 H357" class="arrow"/>
+            <path d="M615 346 H642" class="arrow"/>
+            <path d="M835 280 V156" class="arrow"/>
+
+            <text x="490" y="470" text-anchor="middle" class="tiny">此角色的價值：把設計規格、foundry 製程能力、產品驗證資料與量產品質要求整合成可執行的導入計畫。</text>
+          </svg>
+        </div>
+        <p class="tech-note">圖解為本 brief 依聯詠公開產品資料與 JD 內容整理的技術流程示意，重點在展現 domain understanding，不代表聯詠內部實際產品架構。</p>
+
+        <div class="grid">
+          <div class="card">
+            <strong>1. 顯示品質來自系統整合</strong>
+            DDI、TCON、Bridge、TDDI 與 SoC 會共同影響解析度、刷新率、訊號完整性、觸控反應、畫質與功耗；因此產品工程不能只看單一晶片功能，也要理解客戶平台與 panel 條件。
+          </div>
+          <div class="card">
+            <strong>2. Power management 牽動製程與元件選擇</strong>
+            電源管理元件常涉及 HV / power device / mixed-signal 相關製程與元件特性，必須平衡耐壓、導通阻抗、漏電、ESD、latch-up、熱與可靠度；BCD 可作為理解此類整合型電源 / 類比製程時的重要背景知識。
+          </div>
+          <div class="card">
+            <strong>3. NPI 的關鍵是驗證閉環</strong>
+            從 engineering lot 到量產，角色需要整合 CP/FT result、wafer map、bin split、DOE、failure analysis 與 reliability data，把問題從現象描述推進到 root cause 與 action closure。
+          </div>
+          <div class="card">
+            <strong>4. 車用顯示提高品質門檻</strong>
+            聯詠公開資料提到 automotive TCON/Bridge 與 TDDI 的 ISO 26262 / ASIL 進展，代表車用產品更重視 safety evidence、traceability、change control 與長期可靠度。
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>半導體製程理解：從 wafer process 到產品工程判斷</h2>
+        <p class="lead">對聯詠這類 design house 而言，半導體製程理解的價值不在於取代 foundry，而是能把設計規格、元件特性、製程能力、良率資料與品質要求翻譯成同一套工程語言，讓新製程 / 新元件導入與量產問題收斂更有效率。</p>
+
+        <div class="process-map" aria-label="Semiconductor process understanding value map">
+          <svg viewBox="0 0 980 370" role="img" aria-labelledby="process-title process-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="process-title">Semiconductor process value map</title>
+            <desc id="process-desc">A visual map linking semiconductor process understanding to device behavior, inspection data, reliability validation and product engineering closure.</desc>
+            <defs>
+              <marker id="process-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+                <path d="M0,0 L0,6 L9,3 z" fill="#60727d" />
+              </marker>
+              <style>
+                .pbox{fill:#ffffff;stroke:#cfd7e3;stroke-width:2}
+                .pboxA{fill:#eef7f7;stroke:#0f6b72;stroke-width:2}
+                .pboxB{fill:#fff6f0;stroke:#9b4d2b;stroke-width:2}
+                .plabel{font:600 17px 'Microsoft JhengHei', Arial, sans-serif;fill:#18202b}
+                .psmall{font:13px 'Microsoft JhengHei', Arial, sans-serif;fill:#4e5c6b}
+                .pnote{font:12px 'Microsoft JhengHei', Arial, sans-serif;fill:#5c6878}
+                .parrow{stroke:#60727d;stroke-width:2.2;fill:none;marker-end:url(#process-arrow)}
+              </style>
+            </defs>
+
+            <rect x="30" y="44" width="185" height="100" rx="8" class="pboxA"/>
+            <text x="122" y="76" text-anchor="middle" class="plabel">製程模組</text>
+            <text x="122" y="102" text-anchor="middle" class="psmall">薄膜 / 黃光 / 蝕刻</text>
+            <text x="122" y="123" text-anchor="middle" class="psmall">植入 / 熱處理 / CMP</text>
+
+            <rect x="280" y="44" width="185" height="100" rx="8" class="pbox"/>
+            <text x="372" y="76" text-anchor="middle" class="plabel">元件特性</text>
+            <text x="372" y="102" text-anchor="middle" class="psmall">leakage / breakdown</text>
+            <text x="372" y="123" text-anchor="middle" class="psmall">matching / threshold</text>
+
+            <rect x="530" y="44" width="185" height="100" rx="8" class="pbox"/>
+            <text x="622" y="76" text-anchor="middle" class="plabel">良率訊號</text>
+            <text x="622" y="102" text-anchor="middle" class="psmall">defect pattern</text>
+            <text x="622" y="123" text-anchor="middle" class="psmall">wafer map / bin split</text>
+
+            <rect x="780" y="44" width="170" height="100" rx="8" class="pboxB"/>
+            <text x="865" y="76" text-anchor="middle" class="plabel">產品工程決策</text>
+            <text x="865" y="102" text-anchor="middle" class="psmall">validation priority</text>
+            <text x="865" y="123" text-anchor="middle" class="psmall">risk closure</text>
+
+            <path d="M215 94 H272" class="parrow"/>
+            <path d="M465 94 H522" class="parrow"/>
+            <path d="M715 94 H772" class="parrow"/>
+
+            <rect x="70" y="228" width="250" height="92" rx="8" class="pbox"/>
+            <text x="195" y="260" text-anchor="middle" class="plabel">Inspection / Metrology</text>
+            <text x="195" y="286" text-anchor="middle" class="psmall">把 defect 與 process excursion</text>
+            <text x="195" y="307" text-anchor="middle" class="psmall">轉成 root-cause 線索</text>
+
+            <rect x="365" y="228" width="250" height="92" rx="8" class="pbox"/>
+            <text x="490" y="260" text-anchor="middle" class="plabel">Reliability / Corner</text>
+            <text x="490" y="286" text-anchor="middle" class="psmall">確認新元件不是只在</text>
+            <text x="490" y="307" text-anchor="middle" class="psmall">典型條件下達標</text>
+
+            <rect x="660" y="228" width="250" height="92" rx="8" class="pbox"/>
+            <text x="785" y="260" text-anchor="middle" class="plabel">Foundry Collaboration</text>
+            <text x="785" y="286" text-anchor="middle" class="psmall">對齊製程能力、變更管理</text>
+            <text x="785" y="307" text-anchor="middle" class="psmall">與改善方向</text>
+
+            <path d="M622 144 V188 H195 V220" class="parrow"/>
+            <path d="M372 144 V188 H490 V220" class="parrow"/>
+            <path d="M865 144 V188 H785 V220" class="parrow"/>
+            <text x="490" y="352" text-anchor="middle" class="pnote">這個區塊呈現的是製程理解如何支援新製程 / 新元件驗證、NPI、良率提升與品質閉環。</text>
+          </svg>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-item">
+            <b>製程模組與元件特性</b>
+            <span>理解製程條件會影響 leakage、breakdown、matching、threshold、ESD 與 reliability，能協助判斷新元件是否真正支撐產品規格。</span>
+          </div>
+          <div class="process-item">
+            <b>製程變異與良率</b>
+            <span>能用 process window、wafer-level variation、defect pattern 與 bin split 的語言，協助 product engineering 找到 yield learning 的優先順序。</span>
+          </div>
+          <div class="process-item">
+            <b>Inspection / Metrology</b>
+            <span>KLA 背景可轉化為 inspection data 解讀能力，協助把 defect signal、process excursion 與 root-cause hypothesis 連起來。</span>
+          </div>
+          <div class="process-item">
+            <b>Foundry 與跨部門閉環</b>
+            <span>design house 雖不自建 wafer fab，但需要理解 foundry 能力、限制、變更管理與驗證資料，才能推進新製程 / 新元件到量產。</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>這個職缺實際在解什麼問題</h2>
+        <p>從 JD 來看，這不是單純製程工程師，也不是純 IC designer。比較像是 design house 內部連接 foundry、device、product engineering、quality、test、NPI 與量產的角色。</p>
+        <div class="grid">
+          <div class="card">
+            <strong>新製程 / 新元件規劃與驗證</strong>
+            評估新 process option 或新 device 是否能支撐產品規格，例如 power device、HV device、mixed-signal device 與顯示驅動相關元件；重點是建立 device performance、process window、reliability 與 yield monitor 的驗證邏輯。
+          </div>
+          <div class="card">
+            <strong>新產品導入工程</strong>
+            把 prototype / engineering lot 往量產推進，追蹤 wafer data、test result、yield loss、failure mode 與 qualification readiness。
+          </div>
+          <div class="card">
+            <strong>量產製程與產品工程管理</strong>
+            處理 foundry 製程變異、CP/FT 測試異常、客訴或可靠度議題，讓設計、測試、製程、封測與品質團隊能收斂到同一個 action plan。
+          </div>
+          <div class="card">
+            <strong>良率與品質提升</strong>
+            透過 data review、DOE、failure analysis、process window 調整或 test guardband 改善，把問題從「看到異常」推進到「可判斷根因、可改善、可避免再發」。</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>產業與策略方向</h2>
+        <p>聯詠的主軸仍是顯示與影像相關 IC，但公開資料顯示它也在往車用顯示、觸控整合、功能安全與更高整合度產品推進。2026 年 5 月的官方新聞稿提到，聯詠的 automotive TCON/Bridge 取得 ISO 26262 ASIL B Compliant Product Certification，automotive TDDI 則取得 ASIL B Ready，這代表車用品質、開發流程與 safety evidence 會變得更重要。</p>
+        <div class="callout">
+          <span class="quote">Role interpretation：</span>聯詠的發展可理解為從消費性顯示 IC 的成本、時程與良率競爭，延伸到車用與高可靠度顯示 solution 的品質、驗證與長週期供應競爭。這使製程理解、NPI execution、validation readiness 與跨部門協作能力，成為此職缺的核心價值。
+        </div>
+      </section>
+
+      <section>
+        <h2>此角色可能面對的關鍵議題</h2>
+        <ul>
+          <li>把設計端規格轉成製程與元件驗證項目，例如 device split、corner condition、reliability item、yield monitor 與 qualification criteria。</li>
+          <li>與 foundry 對齊新製程導入條件，包括 process window、wafer acceptance criteria、異常處理流程與量產變更管理。</li>
+          <li>建立 NPI 階段的問題收斂節奏：engineering lot review、CP/FT bin analysis、failure analysis、DOE result、risk closure。</li>
+          <li>把良率改善從單點 debug 變成可追蹤機制，包含 Pareto、root cause hypothesis、action owner、驗證結果與量產導入判斷。</li>
+          <li>若產品進入車用或高可靠度市場，補強品質系統、traceability、reliability evidence 與跨供應鏈溝通。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Candidate Relevance：KLA 製程工程 / NPI 背景對齊</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>JD 要求</th>
+              <th>Candidate evidence</th>
+              <th>Role relevance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>熟悉半導體製程與晶圓廠運作</td>
+              <td>KLA 製程工程師，接觸先進製程與客戶端 wafer inspection / metrology / process control 情境。</td>
+              <td>可協助 design house 以製程與良率語言和 foundry / customer-facing engineering team 對齊，將異常現象轉成可驗證、可追蹤的工程問題。</td>
+            </tr>
+            <tr>
+              <td>新製程 / 新元件開發與驗證</td>
+              <td>Advanced packaging NPI、prototype-to-mass-production、validation readiness、客戶需求轉換。</td>
+              <td>對應新製程 / 新元件導入時所需的 validation planning、risk closure、production readiness 與跨功能溝通能力。</td>
+            </tr>
+            <tr>
+              <td>新產品導入工程</td>
+              <td>NPI 專案支援、客戶 requirement translation、launch readiness、stakeholder alignment。</td>
+              <td>可支援工程樣品到量產導入期間的需求拆解、問題追蹤與跨團隊 issue closure。</td>
+            </tr>
+            <tr>
+              <td>良率提升與品質提升</td>
+              <td>Defect / process issue analysis、製程改善、數據判讀、客戶端問題排查。</td>
+              <td>符合此職缺在 yield improvement、quality improvement 與 product engineering debug 上的實務需求。</td>
+            </tr>
+            <tr>
+              <td>產品測試 / 品質系統經驗加分</td>
+              <td>可強調 validation、qualification、跨部門 issue tracking；若直接測試經驗不足，誠實轉成學習方向。</td>
+              <td>雖需進一步熟悉特定 IC test flow，但既有的驗證、品質閉環與跨部門問題收斂經驗，有助於快速銜接 CP/FT、reliability 與 product engineering 工作語言。</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>應徵定位：製程理解、NPI 執行與量產準備的轉接價值</h2>
+        <p>Hsien Ching Liao 的主要 fit 在於能銜接半導體製程理解、NPI execution、客戶需求轉譯與 production readiness 思維。對聯詠而言，這樣的背景之所以相關，是因為此職缺需要在 design intent、foundry process capability、product validation、yield learning 與 quality closure 之間進行協調。</p>
+        <div class="callout">
+          <span class="quote">定位摘要：</span>具備半導體製程與 NPI 工程背景，接觸 advanced process control、customer-facing validation 與 launch-readiness execution；可支援新製程 / 新元件開發、product engineering、yield improvement 與 quality-driven production ramp。
+        </div>
+        <ul>
+          <li><strong>新技術導入：</strong>參與 advanced packaging inspection solution NPI，支援 validation planning、technical risk closure 與 prototype stage 到 production readiness 的跨功能執行。</li>
+          <li><strong>製程問題分析：</strong>結合 wafer inspection 與 process data 判讀，協助辨識 defect source、process variation signal 與 yield-learning priority。</li>
+          <li><strong>需求轉譯：</strong>將客戶需求轉換為可執行的工程驗證條件，並協調 application、process、product 與 customer-side teams 推進 issue closure。</li>
+          <li><strong>量產準備：</strong>支援 launch-readiness tracking，追蹤 technical validation、risk items 與 customer adoption milestones。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>資料來源</h2>
+        <ul class="source-list">
+          <li><a href="https://www.novatek.com.tw/en-global/Html/aboutus_overview">Novatek official overview</a>：fabless IC design house 定位、顯示驅動 IC 與 SoC solution 產品範圍。</li>
+          <li><a href="https://www.novatek.com.tw/en-global/Product/product/Overview">Novatek product overview</a>：顯示 solution、SoC solution、客戶導向技術與全球 flat-panel display vendor design win 描述。</li>
+          <li><a href="https://www.novatek.com.tw/en-global/Product/product/Index/product2">Novatek Display Driver IC page</a>：DDI 產品定位、性能、低 EMI、低功耗、高整合度與大中小尺寸應用。</li>
+          <li><a href="https://www.novatek.com.tw/en-global/Product/product/Index/product_1">Novatek SoC page</a>：TCON、monitor controller、TV controller、power management controller、digital image controller、CMOS image sensor 等產品應用。</li>
+          <li><a href="https://www.novatek.com.tw/upload/website/_20260527_e_26052914_222.pdf">Novatek ISO 26262 ASIL B certification press release</a>：車用 TCON/Bridge、TDDI 與 functional safety / quality management 發展方向。</li>
+          <li>本 brief 自製技術流程圖：依聯詠公開產品分類與 JD 所列新製程 / 新元件、NPI、良率與品質需求整理，作為外部應徵文件的 domain understanding 示意。</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
